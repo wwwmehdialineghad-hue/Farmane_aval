@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b56">
+  <title>فرمان اول | آموزش رانندگی از صفر تا صد</title>
+  <style>
+    :root{--navy:#123b56;--blue:#176b87;--mint:#e8f5f3;--gold:#f2b84b;--ink:#172b38;--muted:#60717b;--paper:#f6f9fb}
+    *{box-sizing:border-box} body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.9}
+    header{background:linear-gradient(135deg,#102f48,#176b87);color:white;padding:22px 18px 56px}
+    .wrap{max-width:980px;margin:auto;padding:0 16px}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .brand{font-size:1.45rem;font-weight:800}.brand span{color:var(--gold)}
+    nav a{color:white;text-decoration:none;margin:0 8px;font-size:.92rem}
+    .hero{padding:42px 0 0;max-width:720px}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff50;padding:4px 12px;border-radius:30px;font-size:.85rem}
+    h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.35;margin:16px 0}
+    .hero p{color:#e5f1f5;font-size:1.05rem}
+    .btn{display:inline-block;background:var(--gold);color:#182d39;text-decoration:none;padding:10px 18px;border-radius:12px;font-weight:bold;margin-top:12px}
+    main{margin-top:-28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:white;border-radius:18px;padding:20px;box-shadow:0 8px 26px #17364b0d;border:1px solid #e7eef2}
+    .card h2,.card h3{margin-top:0;color:var(--navy)}.icon{font-size:1.8rem}
+    section{margin:28px 0}.section-title{font-size:1.55rem;color:var(--navy);margin-bottom:14px}
+    .notice{background:var(--mint);border-right:5px solid #4b9b8c;padding:16px;border-radius:12px}
+    .steps{padding-right:22px}.steps li{padding:5px 0}
+    .quiz button{border:1px solid #d5e0e6;background:white;padding:10px 14px;border-radius:10px;margin:5px;cursor:pointer;font:inherit}
+    .quiz button:hover{border-color:var(--blue);background:#eff8fb}
+    #result{font-weight:bold;margin-top:10px}
+    footer{background:#102f48;color:#dce9ef;padding:24px 16px;margin-top:36px;text-align:center}
+    footer small{color:#b9cbd4}
+    @media(max-width:600px){nav{align-items:flex-start}nav div:last-child{width:100%}nav a{margin-left:12px;margin-right:0}.hero{padding-top:28px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">🚗 فرمان <span>اول</span></div>
+      <div><a href="#learn">آموزش‌ها</a><a href="#signs">تابلوها</a><a href="#quiz">آزمون کوتاه</a></div>
+    </nav>
+    <div class="hero">
+      <span class="tag">آموزش رانندگی به زبان ساده</span>
+      <h1>با آگاهی بیشتر،<br>ایمن‌تر رانندگی کنیم.</h1>
+      <p>از مفاهیم پایه تا نکته‌های مهم رانندگی ایمن؛ قدم‌به‌قدم و قابل‌فهم برای هنرجویان.</p>
+      <a class="btn" href="#learn">شروع یادگیری</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="learn">
+    <h2 class="section-title">از اینجا شروع کن</h2>
+    <div class="grid">
+      <article class="card"><div class="icon">🧭</div><h3>آمادگی پیش از حرکت</h3><p>تنظیم صندلی و آینه‌ها، بستن کمربند و بررسی اطراف خودرو پیش از شروع حرکت.</p></article>
+      <article class="card"><div class="icon">🚦</div><h3>چراغ‌ها و حق تقدم</h3><p>شناخت مفهوم چراغ راهنمایی، خط ایست و رعایت حق تقدم در تقاطع‌ها.</p></article>
+      <article class="card"><div class="icon">🛣️</div><h3>رانندگی ایمن</h3><p>حفظ فاصله مناسب، توجه به شرایط جاده و پرهیز از حواس‌پرتی هنگام رانندگی.</p></article>
+    </div>
+  </section>
+  <section id="signs">
+    <h2 class="section-title">چند نکته مهم درباره تابلوها</h2>
+    <div class="grid">
+      <article class="card"><div class="icon">⛔</div><h3>تابلوهای بازدارنده</h3><p>این تابلوها محدودیت یا ممنوعیتی را اعلام می‌کنند؛ پیام تابلو را پیش از ادامه مسیر بررسی کنید.</p></article>
+      <article class="card"><div class="icon">⚠️</div><h3>تابلوهای هشداردهنده</h3><p>وجود خطر یا شرایط خاص در مسیر را گوشزد می‌کنند؛ با دیدن آن‌ها هوشیارتر باشید و سرعت را متناسب با شرایط تنظیم کنید.</p></article>
+      <article class="card"><div class="icon">ℹ️</div><h3>تابلوهای آگاهی‌دهنده</h3><p>اطلاعاتی درباره مسیر، خدمات یا جهت حرکت در اختیار راننده قرار می‌دهند.</p></article>
+    </div>
+  </section>
+  <section>
+    <h2 class="section-title">چک‌لیست پیش از حرکت</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>صندلی را طوری تنظیم کن که به فرمان و پدال‌ها دسترسی راحت داشته باشی.</li>
+        <li>آینه‌های وسط و بغل را تنظیم کن.</li>
+        <li>کمربند ایمنی را ببند و از بسته بودن کمربند سرنشینان مطمئن شو.</li>
+        <li>اطراف خودرو را بررسی کن و فقط وقتی مسیر امن است حرکت کن.</li>
+        <li>هنگام رانندگی تلفن همراه را کنار بگذار و تمرکزت را حفظ کن.</li>
+      </ol>
+    </div>
+  </section>
+  <section id="quiz">
+    <h2 class="section-title">آزمون کوتاه</h2>
+    <div class="card quiz">
+      <h3>پیش از حرکت، کدام کار ضروری است؟</h3>
+      <button onclick="answer(false)">تنظیم صدای موسیقی</button>
+      <button onclick="answer(true)">بستن کمربند و تنظیم آینه‌ها</button>
+      <button onclick="answer(false)">عجله برای حرکت</button>
+      <p id="result" aria-live="polite"></p>
+    </div>
+  </section>
+  <div class="notice">یادآوری: این وب‌سایت محتوای آموزشی عمومی دارد. برای یادگیری عملی، همیشه زیر نظر مربی مجاز و مطابق قوانین و مقررات روز رانندگی آموزش ببینید.</div>
+</main>
+<footer><div class="wrap"><strong>فرمان اول</strong><br><small>آموزش رانندگی از صفر تا صد در ایران</small></div></footer>
+<script>
+function answer(correct){
+  const r=document.getElementById('result');
+  r.textContent=correct?'آفرین! پاسخ درست است. ✅':'این گزینه درست نیست؛ دوباره فکر کن و تلاش کن. 🙂';
+  r.style.color=correct?'#16734b':'#9a4b20';
+}
+</script>
+</body>
+</html>
